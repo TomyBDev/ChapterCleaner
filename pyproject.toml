@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chapter-cleaner"
+version = "0.1.1"
+dependencies = [
+    "typer",
+    "typing-extensions",
+    "zipremove",
+]
+
+[project.scripts]
+chapter-cleaner = "src.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

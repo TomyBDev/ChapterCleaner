@@ -1,0 +1,12 @@
+pyproject.toml
+src/__init__.py
+src/__main__.py
+src/chapter_cleaner.py
+src/cli.py
+src/zipfile.py
+src/chapter_cleaner.egg-info/PKG-INFO
+src/chapter_cleaner.egg-info/SOURCES.txt
+src/chapter_cleaner.egg-info/dependency_links.txt
+src/chapter_cleaner.egg-info/entry_points.txt
+src/chapter_cleaner.egg-info/requires.txt
+src/chapter_cleaner.egg-info/top_level.txt
